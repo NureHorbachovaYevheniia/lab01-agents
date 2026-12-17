@@ -1,0 +1,79 @@
+{
+  "goal": "Unknown action",
+  "observations": [
+    "ERROR: unknown action: 'unknown_action'",
+    "ERROR: unknown action: 'unknown_action'",
+    "ERROR: unknown action: 'unknown_action'",
+    "ERROR: unknown action: 'unknown_action'",
+    "ERROR: unknown action: 'unknown_action'",
+    "ERROR: unknown action: 'unknown_action'"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "decision": {
+        "action": "unknown_action",
+        "arguments": {},
+        "decision_summary": "Test: invalid action"
+      },
+      "observation": "ERROR: unknown action: 'unknown_action'",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "step": 2,
+      "decision": {
+        "action": "unknown_action",
+        "arguments": {},
+        "decision_summary": "Test: invalid action"
+      },
+      "observation": "ERROR: unknown action: 'unknown_action'",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "step": 3,
+      "decision": {
+        "action": "unknown_action",
+        "arguments": {},
+        "decision_summary": "Test: invalid action"
+      },
+      "observation": "ERROR: unknown action: 'unknown_action'",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "step": 4,
+      "decision": {
+        "action": "unknown_action",
+        "arguments": {},
+        "decision_summary": "Test: invalid action"
+      },
+      "observation": "ERROR: unknown action: 'unknown_action'",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "step": 5,
+      "decision": {
+        "action": "unknown_action",
+        "arguments": {},
+        "decision_summary": "Test: invalid action"
+      },
+      "observation": "ERROR: unknown action: 'unknown_action'",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "step": 6,
+      "decision": {
+        "action": "unknown_action",
+        "arguments": {},
+        "decision_summary": "Test: invalid action"
+      },
+      "observation": "ERROR: unknown action: 'unknown_action'",
+      "elapsed_seconds": 0.0
+    }
+  ],
+  "step": 6,
+  "llm_calls": 6,
+  "finished": true,
+  "final_answer": "Не вдалося досягти мети за встановлену кількість кроків.",
+  "stop_reason": "MAX_STEPS",
+  "elapsed_seconds": 0.0
+}

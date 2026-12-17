@@ -1,0 +1,258 @@
+horbachova@Jenias-MacBook-Air AI % cd lab01-agents-v3      
+horbachova@Jenias-MacBook-Air lab01-agents-v3 % uv run python main.py "Що таке мікросервісна архітектура?"
+/Users/horbachova/.local/share/uv/python/cpython-3.12-macos-aarch64-none/bin/python3.12: can't open file '/Users/horbachova/Desktop/AI/lab01-agents-v3/main.py': [Errno 2] No such file or directory
+horbachova@Jenias-MacBook-Air lab01-agents-v3 % cd manual-agent
+horbachova@Jenias-MacBook-Air manual-agent % uv run python main.py "Що таке мікросервісна архітектура?"
+
+Мета агента: Що таке мікросервісна архітектура?
+
+--- Крок 1/6 ---
+Очікуємо відповідь Gemini...
+horbachova@Jenias-MacBook-Air manual-agent % uv run python main.py "Що таке мікросервісна архітектура?"
+
+Мета агента: Що таке мікросервісна архітектура?
+
+--- Крок 1/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "lookup_architecture_style",
+  "arguments": {
+    "name": "microservices"
+  },
+  "decision_summary": "Потрібно отримати інформацію про мікросервісну архітектуру для формування відповіді."
+}
+Результат дії: microservices: Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси взаємодіють через визначені інтерфейси.
+Час виконання кроку: 4.106 с
+
+--- Крок 2/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "finish",
+  "arguments": {
+    "answer": "Мікросервісна архітектура — це підхід до розробки програмного забезпечення, у якому застосунок складається з набору невеликих, автономних сервісів. Кожен сервіс виконує специфічне бізнес-завдання, може розгортатисянезалежно та взаємодіє з іншими через чітко визначені інтерфейси."
+  },
+  "decision_summary": "Надано визначення мікросервісної архітектури на основі верифікованих даних."
+}
+Результат дії: FINISHED
+Час виконання кроку: 1.307 с
+Агент завершив роботу.
+
+Trace: traces/69e35a295ad44373871d3767e282d63f.json
+Step 1: {'action': 'lookup_architecture_style', 'arguments': {'name': 'microservices'}, 'decision_summary': 'Потрібно отримати інформацію про мікросервісну архітектуру для формування відповіді.'} -> microservices: Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси взаємодіють черезвизначені інтерфейси.
+Step 2: {'action': 'finish', 'arguments': {'answer': 'Мікросервісна архітектура — це підхід до розробки програмного забезпечення, у якому застосунок складається з набору невеликих, автономних сервісів. Кожен сервіс виконує специфічне бізнес-завдання, може розгортатися незалежно та взаємодіє з іншими через чітко визначені інтерфейси.'}, 'decision_summary': 'Надано визначення мікросервісної архітектури на основі верифікованих даних.'} -> FINISHED
+Мікросервісна архітектура — це підхід до розробки програмного забезпечення, у якому застосунок складається з набору невеликих, автономних сервісів. Кожен сервіс виконує специфічне бізнес-завдання, може розгортатися незалежно та взаємодіє з іншими через чітко визначені інтерфейси.
+LLM calls: 2; stop: finish
+Time: 5.41 s
+horbachova@Jenias-MacBook-Air manual-agent % uv run python main.py "Порівняй шарувату та мікросервісну архітектуру" 
+
+Мета агента: Порівняй шарувату та мікросервісну архітектуру
+
+--- Крок 1/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "lookup_architecture_style",
+  "arguments": {
+    "name": "layered"
+  },
+  "decision_summary": "Потрібно отримати інформацію про шарувату архітектуру."
+}
+Результат дії: layered: Шарувата архітектура: компоненти згруповані за відповідальністю у шари, наприклад представлення, бізнес-логіка та доступ до даних. Шари взаємодіють через визначені інтерфейси.
+Час виконання кроку: 2.686 с
+
+--- Крок 2/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "lookup_architecture_style",
+  "arguments": {
+    "name": "microservices"
+  },
+  "decision_summary": "Потрібно отримати інформацію про мікросервісну архітектуру для подальшого порівняння."
+}
+Результат дії: microservices: Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси взаємодіють через визначені інтерфейси.
+Час виконання кроку: 1.096 с
+
+--- Крок 3/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "finish",
+  "arguments": {
+    "answer": "Шарувата архітектура організовує компоненти у горизонтальні шари за відповідальністю (представлення, бізнес-логіка, доступ до даних) у межах єдиного застосунку, тоді як мікросервісна архітектура розбиває систему нанабір незалежних, автономно розгортаних сервісів, які взаємодіють між собою через мережеві інтерфейси."
+  },
+  "decision_summary": "Порівняння шаруватої та мікросервісної архітектури на основі отриманих даних."
+}
+Результат дії: FINISHED
+Час виконання кроку: 1.054 с
+Агент завершив роботу.
+
+Trace: traces/6e5fe9c167fb4cd497bb416d6e3ccc08.json
+Step 1: {'action': 'lookup_architecture_style', 'arguments': {'name': 'layered'}, 'decision_summary': 'Потрібно отримати інформацію про шарувату архітектуру.'} -> layered: Шарувата архітектура: компоненти згруповані за відповідальністю у шари, наприклад представлення, бізнес-логіка та доступ до даних. Шари взаємодіють через визначені інтерфейси.
+Step 2: {'action': 'lookup_architecture_style', 'arguments': {'name': 'microservices'}, 'decision_summary': 'Потрібно отримати інформацію про мікросервісну архітектуру для подальшого порівняння.'} -> microservices: Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси взаємодіють через визначені інтерфейси.
+Step 3: {'action': 'finish', 'arguments': {'answer': 'Шарувата архітектура організовує компоненти у горизонтальні шари за відповідальністю (представлення, бізнес-логіка, доступ до даних) у межах єдиного застосунку, тоді як мікросервісна архітектура розбиває систему на набір незалежних, автономно розгортаних сервісів, які взаємодіють між собоючерез мережеві інтерфейси.'}, 'decision_summary': 'Порівняння шаруватої та мікросервісної архітектури на основі отриманих даних.'} -> FINISHED
+Шарувата архітектура організовує компоненти у горизонтальні шари за відповідальністю (представлення, бізнес-логіка, доступ до даних) у межах єдиного застосунку, тоді як мікросервісна архітектура розбиває систему на набір незалежних, автономно розгортаних сервісів, які взаємодіють між собою через мережеві інтерфейси.
+LLM calls: 3; stop: finish
+Time: 4.84 s
+horbachova@Jenias-MacBook-Air manual-agent % uv run python main.py "Порівняй шарувату, мікросервісну та подієво-орієнтовану архітектуру"
+
+Мета агента: Порівняй шарувату, мікросервісну та подієво-орієнтовану архітектуру
+
+--- Крок 1/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "lookup_architecture_style",
+  "arguments": {
+    "name": "layered"
+  },
+  "decision_summary": "Потрібно отримати інформацію про шарувату архітектуру."
+}
+Результат дії: layered: Шарувата архітектура: компоненти згруповані за відповідальністю у шари, наприклад представлення, бізнес-логіка та доступ до даних. Шари взаємодіють через визначені інтерфейси.
+Час виконання кроку: 1.524 с
+
+--- Крок 2/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "lookup_architecture_style",
+  "arguments": {
+    "name": "microservices"
+  },
+  "decision_summary": "Потрібно отримати інформацію про мікросервісну архітектуру для порівняння."
+}
+Результат дії: microservices: Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси взаємодіють через визначені інтерфейси.
+Час виконання кроку: 0.644 с
+
+--- Крок 3/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "lookup_architecture_style",
+  "arguments": {
+    "name": "event-driven"
+  },
+  "decision_summary": "Потрібно отримати інформацію про подієво-орієнтовану архітектуру для порівняння."
+}
+Результат дії: event-driven: Подієво-орієнтована архітектура: виробники публікують події, а споживачі реагують на них. Виробник не повинен знати конкретних споживачів події.
+Час виконання кроку: 0.743 с
+
+--- Крок 4/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "finish",
+  "arguments": {
+    "answer": "Шарувата архітектура організує систему за горизонтальними рівнями відповідальності, мікросервісна —розбиває застосунок на незалежно розгорτώвані автономні сервіси, а події-орієнтована — базується на асинхронній публікації та обробці подій між компонентами."
+  },
+  "decision_summary": "Порівняння архітектурних стилів успішно завершено на основі зібраних даних."
+}
+Результат дії: FINISHED
+Час виконання кроку: 0.961 с
+Агент завершив роботу.
+
+Trace: traces/84112405d20c40b6b0699dbcbeffc987.json
+Step 1: {'action': 'lookup_architecture_style', 'arguments': {'name': 'layered'}, 'decision_summary': 'Потрібно отримати інформацію про шарувату архітектуру.'} -> layered: Шарувата архітектура: компоненти згруповані за відповідальністю у шари, наприклад представлення, бізнес-логіка та доступ до даних. Шари взаємодіють через визначені інтерфейси.
+Step 2: {'action': 'lookup_architecture_style', 'arguments': {'name': 'microservices'}, 'decision_summary': 'Потрібно отримати інформацію про мікросервісну архітектуру для порівняння.'} -> microservices: Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси взаємодіють через визначеніінтерфейси.
+Step 3: {'action': 'lookup_architecture_style', 'arguments': {'name': 'event-driven'}, 'decision_summary': 'Потрібно отримати інформацію про подієво-орієнтовану архітектуру для порівняння.'} -> event-driven: Подієво-орієнтована архітектура: виробники публікують події, а споживачі реагують на них. Виробник не повинен знати конкретних споживачів події.
+Step 4: {'action': 'finish', 'arguments': {'answer': 'Шарувата архітектура організує систему за горизонтальними рівнями відповідальності, мікросервісна — розбиває застосунок на незалежно розгорτώвані автономні сервіси, а події-орієнтована — базується на асинхронній публікації та обробці подій між компонентами.'}, 'decision_summary': 'Порівняння архітектурних стилів успішно завершено на основі зібраних даних.'} -> FINISHED
+Шарувата архітектура організує систему за горизонтальними рівнями відповідальності, мікросервісна — розбиває застосунок на незалежно розгорτώвані автономні сервіси, а події-орієнтована — базується на асинхронній публікації та обробці подій між компонентами.
+LLM calls: 4; stop: finish
+Time: 3.87 s
+horbachova@Jenias-MacBook-Air manual-agent % uv run python main.py "Що таке мікроядерна архітектура?"
+
+Мета агента: Що таке мікроядерна архітектура?
+
+--- Крок 1/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "lookup_architecture_style",
+  "arguments": {
+    "name": "microkernel"
+  },
+  "decision_summary": "Здійснюю пошук інформації про мікроядерну архітектуру."
+}
+Результат дії: NOT_FOUND: no verified information about 'microkernel'.
+Час виконання кроку: 1.605 с
+
+--- Крок 2/6 ---
+Очікуємо відповідь Gemini...
+Traceback (most recent call last):
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/main.py", line 26, in <module>
+    main()
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/main.py", line 17, in main
+    state = run_agent(args.goal)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/agent/loop.py", line 61, in run_agent
+    decision = decision_fn(
+               ^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/agent/reasoning.py", line 70, in get_decision
+    response = client.models.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6213, in generate_content
+    response = self._generate_content_with_continuation(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/google/genai/models.py", line 6054, in _generate_content_with_continuation
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/google/genai/models.py", line 4582, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2387, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2163, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 2140, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/manual-agent/.venv/lib/python3.12/site-packages/google/genai/errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+horbachova@Jenias-MacBook-Air manual-agent % uv run python main.py "Що таке архітектура програмного забезпечення?"
+
+Мета агента: Що таке архітектура програмного забезпечення?
+
+--- Крок 1/6 ---
+Очікуємо відповідь Gemini...
+Рішення Gemini:
+{
+  "action": "finish",
+  "arguments": {
+    "answer": "Архітектура програмного забезпечення — це фундаментальна організація системи, яка визначає її компоненти, їхні взаємозв'язки, принципи проектування та еволюцію."
+  },
+  "decision_summary": "Надано загальне визначення архітектури програмного забезпечення без потреби у додаткових пошуках."
+}
+Результат дії: FINISHED
+Час виконання кроку: 2.61 с
+Агент завершив роботу.
+
+Trace: traces/20282f7014ed4ac9858b4a1dcf6011c5.json
+Step 1: {'action': 'finish', 'arguments': {'answer': "Архітектура програмного забезпечення — це фундаментальна організація системи, яка визначає її компоненти, їхні взаємозв'язки, принципи проектування та еволюцію."}, 'decision_summary': 'Надано загальне визначення архітектури програмного забезпечення без потреби у додаткових пошуках.'} -> FINISHED
+Архітектура програмного забезпечення — це фундаментальна організація системи, яка визначає її компоненти, їхні взаємозв'язки, принципи проектування та еволюцію.
+LLM calls: 1; stop: finish

@@ -1,0 +1,35 @@
+[project]
+name = "adk-agent"
+version = "1.0.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "google-adk==2.17.0",
+    "google-genai",
+    "python-dotenv",
+    "fastapi",
+    "uvicorn",
+    "httpx",
+]
+
+[project.optional-dependencies]
+lint = ["ruff", "codespell", "ty"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "W292", "RUF001"]
+
+[tool.codespell]
+skip = "uv.lock,.venv,.google-agents-cli"

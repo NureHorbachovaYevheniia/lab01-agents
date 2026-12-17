@@ -1,0 +1,7 @@
+name: adk-agent
+agent_directory: app
+language: python
+create_params:
+  root_agent_name: root_agent
+  deployment_target: none
+  session_type: in_memory

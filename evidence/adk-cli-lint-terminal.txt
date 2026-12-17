@@ -1,0 +1,327 @@
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/.local/share/uv-venvs/adk-agent/lib/python3.12/site-packages/uvicorn/main.py", line 476, in main
+    run(
+  File "/Users/horbachova/.local/share/uv-venvs/adk-agent/lib/python3.12/site-packages/uvicorn/main.py", line 654, in run
+    config.load_app()
+  File "/Users/horbachova/.local/share/uv-venvs/adk-agent/lib/python3.12/site-packages/uvicorn/config.py", line 437, in load_app
+    return import_from_string(self.app)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/.local/share/uv-venvs/adk-agent/lib/python3.12/site-packages/uvicorn/importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/horbachova/Desktop/AI/lab01-agents-v3/adk-agent/app/fast_api_app.py", line 65, in <module>
+    app: FastAPI = get_fast_api_app(
+                   ^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/.local/share/uv-venvs/adk-agent/lib/python3.12/site-packages/google/adk/cli/fast_api.py", line 444, in get_fast_api_app
+    app = adk_web_server.get_fast_api_app(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/.local/share/uv-venvs/adk-agent/lib/python3.12/site-packages/google/adk/cli/dev_server.py", line 1438, in get_fast_api_app
+    app = super().get_fast_api_app(**kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/.local/share/uv-venvs/adk-agent/lib/python3.12/site-packages/google/adk/cli/api_server.py", line 1631, in get_fast_api_app
+    _setup_telemetry(
+  File "/Users/horbachova/.local/share/uv-venvs/adk-agent/lib/python3.12/site-packages/google/adk/cli/api_server.py", line 1011, in _setup_telemetry
+    _setup_gcp_telemetry(internal_processors)
+  File "/Users/horbachova/.local/share/uv-venvs/adk-agent/lib/python3.12/site-packages/google/adk/cli/api_server.py", line 1053, in _setup_gcp_telemetry
+    credentials, project_id = google.auth.default(scopes=[_CLOUD_PLATFORM_SCOPE])
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/horbachova/.local/share/uv-venvs/adk-agent/lib/python3.12/site-packages/google/auth/_default.py", line 750, in default
+    raise exceptions.DefaultCredentialsError(_CLOUD_SDK_MISSING_CREDENTIALS)
+google.auth.exceptions.DefaultCredentialsError: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+
+horbachova@Jenias-MacBook-Air adk-agent % ls -ld .venv
+lrwxr-xr-x@ 1 horbachova  staff  49 Dec 17 04:28 .venv -> /Users/horbachova/.local/share/uv-venvs/adk-agent
+horbachova@Jenias-MacBook-Air adk-agent % agents-cli run "Що таке гексагональна архітектура?"
+Starting a temporary local server on port 18080 (stops automatically when done).
+[user]: Що таке гексагональна архітектура?
+[root_agent]: 
+[tool_call: lookup_architecture_style({"name": "hexagonal"})]
+[tool_response: lookup_architecture_style -> {"result": "hexagonal: \u0413\u0435\u043a\u0441\u0430\u0433\u043e\u043d\u0430\u043b\u044c\u043d\u0430 \u0430\u0440\u0445\u0456\u0442\u0435\u043a\u0442\u0443\u0440\u0430 (\u043f\u043e\u0440\u0442\u0438 \u0439 \u0430\u0434\u0430\u043f\u0442\u0435\u0440\u0438): \u044f\u0434\u0440\u043e \u0437\u0430\u0441\u0442\u043e\u0441\u0443\u043d\u043a\u0443 \u0432\u0456\u0434\u043e\u043a\u0440\u0435\u043c\u043b\u044e\u0454\u0442\u044c\u0441\u044f \u0432\u0456\u0434 \u0437\u043e\u0432\u043d\u0456\u0448\u043d\u0456\u0445 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0456\u0439 \u0447\u0435\u0440\u0435\u0437 \u043f\u043e\u0440\u0442\u0438. \u0410\u0434\u0430\u043f\u0442\u0435\u0440\u0438 \u0440\u0435\u0430\u043b\u0456\u0437\u0443\u044e\u0442\u044c \u0432\u0437\u0430\u0454\u043c\u043e\u0434\u0456\u044e \u0437 \u0456\u043d\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u043e\u043c, \u0431\u0430\u0437\u043e\u044e \u0434\u0430\u043d\u0438\u0445 \u0430\u0431\u043e \u0456\u043d\u0448\u0438\u043c\u0438 \u0441\u0438\u0441\u0442\u0435\u043c\u0430\u043c\u0438."}]**Гексагональна архітектура** (також відома як архітектура «порти й адаптери») — це архітектурний стиль, у якому:
+
+* **Ядро застосунку** відокремлюється від зовнішніх технологій через **порти**.
+* **Адаптери** реалізують взаємодію з користувацьким інтерфейсом, базою даних або іншими зовнішніми системами.
+
+Session: addc7d17-d63e-4748-a37c-06afe9ad5924
+  One-off session — add --start-server to keep the local server (and its sessions) alive so you can resume with --session-id.
+Local server stopped.
+horbachova@Jenias-MacBook-Air adk-agent % agents-cli lint
+  ▸ uv sync --dev --extra lint
+Resolved 183 packages in 34ms
+      Built adk-agent @ file:///Users/horbachova/Library/Mobile%20Documents/com~apple~CloudDocs/Desktop/AI/lab01-agents-v3/adk-agent                                                        
+Prepared 4 packages in 5.53s
+Uninstalled 1 package in 4ms
+Installed 4 packages in 10ms
+ - adk-agent==0.1.0 (from file:///Users/horbachova/Desktop/AI/lab01-agents-v3/adk-agent)
+ + adk-agent==0.1.0 (from file:///Users/horbachova/Library/Mobile%20Documents/com~apple~CloudDocs/Desktop/AI/lab01-agents-v3/adk-agent)
+ + codespell==2.4.3
+ + ruff==0.17.7
+ + ty==1.4.0
+  ▸ uv run ruff check .
+I001 [*] Import block is un-sorted or un-formatted
+ --> app/agent.py:1:1
+  |
+1 | / import os
+2 | | from google.adk.agents import Agent
+3 | | from google.adk.apps import App
+4 | | from google.adk.models import Gemini
+5 | | from google.genai import types
+6 | | from .environment import lookup_architecture_style
+  | |__________________________________________________^
+7 |
+8 |   INSTRUCTION = """
+  |
+help: Organize imports
+  |
+1 | import os
+2 +
+3 | from google.adk.agents import Agent
+4 | from google.adk.apps import App
+5 | from google.adk.models import Gemini
+6 | from google.genai import types
+7 +
+8 | from .environment import lookup_architecture_style
+  |
+
+RUF001 String contains ambiguous `і` (CYRILLIC SMALL LETTER BYELORUSSIAN-UKRAINIAN I). Did you mean `i` (LATIN SMALL LETTER I)?
+  --> app/agent.py:10:21
+   |
+ 8 | INSTRUCTION = """
+ 9 | ROLE: навчальний помічник з архітектурних стилів ПЗ.
+10 | PURPOSE: пояснювати і порівнювати стилі на основі перевірених фактів.
+   |                     ^
+11 | LANGUAGE: українська.
+12 | BEHAVIOR RULES:
+   |
+
+RUF001 String contains ambiguous `Н` (CYRILLIC CAPITAL LETTER EN). Did you mean `H` (LATIN CAPITAL LETTER H)?
+  --> app/agent.py:16:4
+   |
+14 | 2. Ідентифікатори: layered, client-server, microservices, event-driven, pipes-and-filters, hexagonal.
+15 | 3. Якщо отримано NOT_FOUND, повідом про відсутність перевірених фактів.
+16 | 4. Не додавай неперевірені факти про конкретні стилі.
+   |    ^
+17 | 5. Не повторюй виклики з тим самим аргументом.
+18 | 6. На загальні питання про архітектуру відповідай коротко без інструмента.
+   |
+
+RUF001 String contains ambiguous `е` (CYRILLIC SMALL LETTER IE). Did you mean `e` (LATIN SMALL LETTER E)?
+  --> app/agent.py:16:5
+   |
+14 | 2. Ідентифікатори: layered, client-server, microservices, event-driven, pipes-and-filters, hexagonal.
+15 | 3. Якщо отримано NOT_FOUND, повідом про відсутність перевірених фактів.
+16 | 4. Не додавай неперевірені факти про конкретні стилі.
+   |     ^
+17 | 5. Не повторюй виклики з тим самим аргументом.
+18 | 6. На загальні питання про архітектуру відповідай коротко без інструмента.
+   |
+
+RUF001 String contains ambiguous `Н` (CYRILLIC CAPITAL LETTER EN). Did you mean `H` (LATIN CAPITAL LETTER H)?
+  --> app/agent.py:17:4
+   |
+15 | 3. Якщо отримано NOT_FOUND, повідом про відсутність перевірених фактів.
+16 | 4. Не додавай неперевірені факти про конкретні стилі.
+17 | 5. Не повторюй виклики з тим самим аргументом.
+   |    ^
+18 | 6. На загальні питання про архітектуру відповідай коротко без інструмента.
+19 | LIMITATIONS: не виконуй дій поза переліком інструментів; не вигадуй джерел.
+   |
+
+RUF001 String contains ambiguous `е` (CYRILLIC SMALL LETTER IE). Did you mean `e` (LATIN SMALL LETTER E)?
+  --> app/agent.py:17:5
+   |
+15 | 3. Якщо отримано NOT_FOUND, повідом про відсутність перевірених фактів.
+16 | 4. Не додавай неперевірені факти про конкретні стилі.
+17 | 5. Не повторюй виклики з тим самим аргументом.
+   |     ^
+18 | 6. На загальні питання про архітектуру відповідай коротко без інструмента.
+19 | LIMITATIONS: не виконуй дій поза переліком інструментів; не вигадуй джерел.
+   |
+
+RUF001 String contains ambiguous `Н` (CYRILLIC CAPITAL LETTER EN). Did you mean `H` (LATIN CAPITAL LETTER H)?
+  --> app/agent.py:18:4
+   |
+16 | 4. Не додавай неперевірені факти про конкретні стилі.
+17 | 5. Не повторюй виклики з тим самим аргументом.
+18 | 6. На загальні питання про архітектуру відповідай коротко без інструмента.
+   |    ^
+19 | LIMITATIONS: не виконуй дій поза переліком інструментів; не вигадуй джерел.
+20 | """
+   |
+
+RUF001 String contains ambiguous `а` (CYRILLIC SMALL LETTER A). Did you mean `a` (LATIN SMALL LETTER A)?
+  --> app/agent.py:18:5
+   |
+16 | 4. Не додавай неперевірені факти про конкретні стилі.
+17 | 5. Не повторюй виклики з тим самим аргументом.
+18 | 6. На загальні питання про архітектуру відповідай коротко без інструмента.
+   |     ^
+19 | LIMITATIONS: не виконуй дій поза переліком інструментів; не вигадуй джерел.
+20 | """
+   |
+
+RUF001 String contains ambiguous `у` (CYRILLIC SMALL LETTER U). Did you mean `y` (LATIN SMALL LETTER Y)?
+  --> app/environment.py:12:81
+   |
+10 | """
+11 | STYLES: dict[str, str] = {
+12 |     "layered": "Шарувата архітектура: компоненти згруповані за відповідальністю у шари, наприклад представлення, бізнес-логіка та дост…
+   |                                                                                 ^
+13 |     "client-server": "Клієнт-серверна архітектура: клієнт запитує дані або послуги, а сервер їх надає. Клієнт і сервер мають різні рол…
+14 |     "microservices": "Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси…
+   |
+
+RUF001 String contains ambiguous `а` (CYRILLIC SMALL LETTER A). Did you mean `a` (LATIN SMALL LETTER A)?
+  --> app/environment.py:13:72
+   |
+11 | STYLES: dict[str, str] = {
+12 |     "layered": "Шарувата архітектура: компоненти згруповані за відповідальністю у шари, наприклад представлення, бізнес-логіка та дост…
+13 |     "client-server": "Клієнт-серверна архітектура: клієнт запитує дані або послуги, а сервер їх надає. Клієнт і сервер мають різні рол…
+   |                                                                        ^
+14 |     "microservices": "Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси…
+15 |     "event-driven": "Подієво-орієнтована архітектура: виробники публікують події, а споживачі реагують на них. Виробник не повинен зна…
+   |
+
+RUF001 String contains ambiguous `б` (CYRILLIC SMALL LETTER BE). Did you mean `6` (DIGIT SIX)?
+  --> app/environment.py:13:73
+   |
+11 | STYLES: dict[str, str] = {
+12 |     "layered": "Шарувата архітектура: компоненти згруповані за відповідальністю у шари, наприклад представлення, бізнес-логіка та дост…
+13 |     "client-server": "Клієнт-серверна архітектура: клієнт запитує дані або послуги, а сервер їх надає. Клієнт і сервер мають різні рол…
+   |                                                                         ^
+14 |     "microservices": "Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси…
+15 |     "event-driven": "Подієво-орієнтована архітектура: виробники публікують події, а споживачі реагують на них. Виробник не повинен зна…
+   |
+
+RUF001 String contains ambiguous `о` (CYRILLIC SMALL LETTER O). Did you mean `o` (LATIN SMALL LETTER O)?
+  --> app/environment.py:13:74
+   |
+11 | STYLES: dict[str, str] = {
+12 |     "layered": "Шарувата архітектура: компоненти згруповані за відповідальністю у шари, наприклад представлення, бізнес-логіка та дост…
+13 |     "client-server": "Клієнт-серверна архітектура: клієнт запитує дані або послуги, а сервер їх надає. Клієнт і сервер мають різні рол…
+   |                                                                          ^
+14 |     "microservices": "Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси…
+15 |     "event-driven": "Подієво-орієнтована архітектура: виробники публікують події, а споживачі реагують на них. Виробник не повинен зна…
+   |
+
+RUF001 String contains ambiguous `а` (CYRILLIC SMALL LETTER A). Did you mean `a` (LATIN SMALL LETTER A)?
+  --> app/environment.py:13:85
+   |
+11 | STYLES: dict[str, str] = {
+12 |     "layered": "Шарувата архітектура: компоненти згруповані за відповідальністю у шари, наприклад представлення, бізнес-логіка та дост…
+13 |     "client-server": "Клієнт-серверна архітектура: клієнт запитує дані або послуги, а сервер їх надає. Клієнт і сервер мають різні рол…
+   |                                                                                     ^
+14 |     "microservices": "Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси…
+15 |     "event-driven": "Подієво-орієнтована архітектура: виробники публікують події, а споживачі реагують на них. Виробник не повинен зна…
+   |
+
+RUF001 String contains ambiguous `і` (CYRILLIC SMALL LETTER BYELORUSSIAN-UKRAINIAN I). Did you mean `i` (LATIN SMALL LETTER I)?
+  --> app/environment.py:13:111
+   |
+11 | STYLES: dict[str, str] = {
+12 |     "layered": "Шарувата архітектура: компоненти згруповані за відповідальністю у шари, наприклад представлення, бізнес-логіка та дост…
+13 |     "client-server": "Клієнт-серверна архітектура: клієнт запитує дані або послуги, а сервер їх надає. Клієнт і сервер мають різні рол…
+   |                                                                                                               ^
+14 |     "microservices": "Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси…
+15 |     "event-driven": "Подієво-орієнтована архітектура: виробники публікують події, а споживачі реагують на них. Виробник не повинен зна…
+   |
+
+RUF001 String contains ambiguous `а` (CYRILLIC SMALL LETTER A). Did you mean `a` (LATIN SMALL LETTER A)?
+  --> app/environment.py:15:83
+   |
+13 |     "client-server": "Клієнт-серверна архітектура: клієнт запитує дані або послуги, а сервер їх надає. Клієнт і сервер мають різні рол…
+14 |     "microservices": "Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси…
+15 |     "event-driven": "Подієво-орієнтована архітектура: виробники публікують події, а споживачі реагують на них. Виробник не повинен зна…
+   |                                                                                   ^
+16 |     "pipes-and-filters": "Конвеєр і фільтри: обробка даних розбивається на окремі фільтри, які передають результат наступним етапам че…
+17 |     "hexagonal": "Гексагональна архітектура (порти й адаптери): ядро застосунку відокремлюється від зовнішніх технологій через порти. …
+   |
+
+RUF001 String contains ambiguous `і` (CYRILLIC SMALL LETTER BYELORUSSIAN-UKRAINIAN I). Did you mean `i` (LATIN SMALL LETTER I)?
+  --> app/environment.py:16:35
+   |
+14 |     "microservices": "Мікросервісна архітектура: застосунок складається з автономних сервісів, які можна розгортати незалежно. Сервіси…
+15 |     "event-driven": "Подієво-орієнтована архітектура: виробники публікують події, а споживачі реагують на них. Виробник не повинен зна…
+16 |     "pipes-and-filters": "Конвеєр і фільтри: обробка даних розбивається на окремі фільтри, які передають результат наступним етапам че…
+   |                                   ^
+17 |     "hexagonal": "Гексагональна архітектура (порти й адаптери): ядро застосунку відокремлюється від зовнішніх технологій через порти. …
+18 | }
+   |
+
+RUF001 String contains ambiguous `а` (CYRILLIC SMALL LETTER A). Did you mean `a` (LATIN SMALL LETTER A)?
+  --> app/environment.py:17:192
+   |
+15 | …винен знати конкретних споживачів події.",
+16 | …етапам через канали. Фільтри можна повторно використовувати.",
+17 | …з порти. Адаптери реалізують взаємодію з інтерфейсом, базою даних або іншими системами.",
+   |                                                                    ^
+18 | …
+19 | …
+   |
+
+RUF001 String contains ambiguous `б` (CYRILLIC SMALL LETTER BE). Did you mean `6` (DIGIT SIX)?
+  --> app/environment.py:17:193
+   |
+15 | …инен знати конкретних споживачів події.",
+16 | …тапам через канали. Фільтри можна повторно використовувати.",
+17 | … порти. Адаптери реалізують взаємодію з інтерфейсом, базою даних або іншими системами.",
+   |                                                                    ^
+18 | …
+19 | …
+   |
+
+RUF001 String contains ambiguous `о` (CYRILLIC SMALL LETTER O). Did you mean `o` (LATIN SMALL LETTER O)?
+  --> app/environment.py:17:194
+   |
+15 | …нен знати конкретних споживачів події.",
+16 | …апам через канали. Фільтри можна повторно використовувати.",
+17 | …порти. Адаптери реалізують взаємодію з інтерфейсом, базою даних або іншими системами.",
+   |                                                                    ^
+18 | …
+19 | …
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> app/fast_api_app.py:1:1
+  |
+1 | / import os
+2 | | from pathlib import Path
+3 | |
+4 | | from dotenv import load_dotenv
+5 | | from fastapi import FastAPI
+6 | | from google.adk.cli.fast_api import get_fast_api_app
+  | |____________________________________________________^
+help: Organize imports
+  |
+7 |
+  -
+8 | # Коренева папка проєкту
+  |
+
+W292 [*] No newline at end of file
+  --> app/fast_api_app.py:38:6
+   |
+36 |         host="127.0.0.1",
+37 |         port=8080
+38 |     )
+   |      ^
+help: Add trailing newline
+   |
+37 |         port=8080
+   -     )
+38 +     )
+   |
+
+Found 21 errors.
+[*] 3 fixable with `--fix`.
+agents-cli v1.18.0
+❌ Error: Ruff check failed (exit code 1)

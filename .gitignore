@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.venv
+.env.*
+!.env.example
+.google-agents-cli/
+.adk/
+*.egg-info/
+.coverage
